@@ -38,8 +38,8 @@ export function EspecialidadeGuiaMedicoHistorico() {
   return (
     <div className="p-6">
       <div className="mb-4 text-sm text-gray-600">
-        Guia Médico &gt; Especialidade &gt;{" "}
-        <span className="text-gray-700">Especialidade do Guia Médico</span> &gt;{" "}
+        Guia Médico &gt;{" "}
+        <span className="text-gray-700">Especialidade Guia Médico</span> &gt;{" "}
         <span className="font-semibold text-black">Histórico e auditoria</span>
       </div>
 

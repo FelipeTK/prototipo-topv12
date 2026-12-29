@@ -80,14 +80,14 @@ const menuItems: MenuItem[] = [
         ],
       },
       {
-        id: "sub-especialidade",
-        label: "Especialidade",
+        id: "especialidade-guia-medico",
+        label: "Especialidade Guia Médico",
+        path: "/especialidade-guia-medico",
+      },
+      {
+        id: "sub-vinculacoes",
+        label: "Vinculações",
         children: [
-          {
-            id: "especialidade-guia-medico",
-            label: "Especialidade do Guia Médico",
-            path: "/especialidade-guia-medico",
-          },
           {
             id: "tipo-estabelecimento-especialidade",
             label: "Tipo de Estabelecimento x Especialidade",
@@ -95,12 +95,12 @@ const menuItems: MenuItem[] = [
           },
           {
             id: "vinculacao-especialidade",
-            label: "Vinculação da Especialidade do Guia Médico",
+            label: "Especialidade Guia Médico",
             path: "/vinculacao-especialidade",
           },
           {
             id: "tipo-prestador-tipo-busca",
-            label: "Tipo Prestador x Tipo de Busca",
+            label: "Tipo Prestador",
             path: "/tipo-prestador-tipo-busca",
           },
           {
@@ -108,12 +108,6 @@ const menuItems: MenuItem[] = [
             label: "Tipo Prestador x Grupo de Serviço",
             path: "/vinculo-tipo-estab-grupo-servico",
           },
-        ],
-      },
-      {
-        id: "sub-vinculacao",
-        label: "Vinculação",
-        children: [
           {
             id: "regimes-atendimento",
             label: "Regimes de Atendimento",
@@ -141,11 +135,6 @@ const menuItems: MenuItem[] = [
             path: "/observacoes-prestador-rede",
           },
         ],
-      },
-      {
-        id: "geracao-pdf",
-        label: "Geração PDF de Rede",
-        path: "/geracao-pdf",
       },
     ],
   },
@@ -180,10 +169,6 @@ export function Layout() {
     "servicos-honorarios-tabelas",
     "parametrizacao",
     "guia-medico",
-    "sub-ordenacao-raio",
-    "sub-especialidade",
-    "sub-vinculacao",
-    "sub-observacao",
     "sub-rede-indireta",
   ]);
   const [searchTerm, setSearchTerm] = useState("");

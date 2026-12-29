@@ -331,7 +331,7 @@ export function TipoAtendimentoEspecialidade() {
     <div className="p-6">
       {/* Breadcrumb */}
       <div className="mb-4 text-sm text-gray-600">
-        Guia Médico &gt; Especialidade &gt;{" "}
+        Guia Médico &gt; Vinculações &gt;{" "}
         <span className="font-semibold text-black">
           Tipo de Estabelecimento x Especialidade
         </span>

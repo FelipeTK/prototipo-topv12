@@ -348,7 +348,7 @@ export function TipoPrestadorTipoBusca() {
         id: `${Date.now()}-save`,
         dataHora: ts,
         usuario: "Administrador do Sistema",
-        campo: "Tipo Prestador x Tipo de Busca",
+        campo: "Tipo Prestador",
         valorAnterior: "",
         valorAtual: `Configuração da rede ${tipoRede.toLowerCase()} salva`,
       },
@@ -367,8 +367,8 @@ export function TipoPrestadorTipoBusca() {
   return (
     <GmPage>
       <div style={{ marginBottom: 8, fontSize: 12, color: "#777" }}>
-        Guia Médico &gt; Especialidade &gt;{" "}
-        <strong style={{ color: "#333" }}>Tipo Prestador x Tipo de Busca</strong>
+        Guia Médico &gt; Vinculações &gt;{" "}
+        <strong style={{ color: "#333" }}>Tipo Prestador</strong>
       </div>
 
       <GmToolbar
@@ -393,7 +393,7 @@ export function TipoPrestadorTipoBusca() {
       />
 
       <div style={{ fontWeight: 600, fontSize: 15, color: "#007f87", margin: "8px 0 4px" }}>
-        Tipo Prestador x Tipo de Busca
+        Tipo Prestador
       </div>
 
       <GmSection title="Tipo de Rede">

@@ -10,10 +10,9 @@ export function Home() {
           </p>
           <ul style={{ marginTop: 12, color: "#555", lineHeight: 1.7 }}>
             <li>Ordenação e Raio: Ordenação do Guia Médico e Definição do Raio de Abrangência</li>
-            <li>Especialidade: Especialidade do Guia Médico, Tipo de Estabelecimento x Especialidade, Vinculação da Especialidade, Tipo Prestador x Tipo de Busca e Tipo Prestador x Grupo de Serviço</li>
-            <li>Vinculação: Regimes de Atendimento</li>
+            <li>Especialidade Guia Médico</li>
+            <li>Vinculações: Tipo de Estabelecimento x Especialidade, Especialidade Guia Médico, Tipo Prestador, Tipo Prestador x Grupo de Serviço e Regimes de Atendimento</li>
             <li>Observação: Cadastro de Observação, Título e Vinculação Obs. x Rede x Endereço</li>
-            <li>Geração PDF de Rede</li>
           </ul>
         </div>
       </div>

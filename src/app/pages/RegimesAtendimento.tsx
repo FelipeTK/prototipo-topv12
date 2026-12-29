@@ -206,7 +206,7 @@ export function RegimesAtendimento() {
   return (
     <GmPage>
       <div style={{ marginBottom: 8, fontSize: 12, color: "#777" }}>
-        Guia Médico &gt; Vinculação &gt;{" "}
+        Guia Médico &gt; Vinculações &gt;{" "}
         <strong style={{ color: "#333" }}>Regimes de Atendimento</strong>
       </div>
 

@@ -344,7 +344,7 @@ export function GeracaoPdf() {
   return (
     <GmPage>
       <div style={{ marginBottom: 8, fontSize: 12, color: "#777" }}>
-        Guia Médico &gt;{" "}
+        Interface Genérica &gt;{" "}
         <strong style={{ color: "#333" }}>Geração PDF de Rede</strong>
       </div>
 

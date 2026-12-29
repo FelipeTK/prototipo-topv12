@@ -38,7 +38,7 @@ export function TipoAtendimentoEspecialidadeHistorico() {
   return (
     <div className="p-6">
       <div className="mb-4 text-sm text-gray-600">
-        Guia Médico &gt; Especialidade &gt;{" "}
+        Guia Médico &gt; Vinculações &gt;{" "}
         <span className="text-gray-700">Tipo de Estabelecimento x Especialidade</span> &gt;{" "}
         <span className="font-semibold text-black">Histórico e auditoria</span>
       </div>

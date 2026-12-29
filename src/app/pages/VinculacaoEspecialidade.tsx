@@ -372,14 +372,14 @@ export function VinculacaoEspecialidade() {
     <div className="p-6">
       {/* Breadcrumb */}
       <div className="mb-4 text-sm text-gray-600">
-        Guia Médico &gt; Especialidade &gt;{" "}
-        <span className="font-semibold text-black">Vinculação da Especialidade do Guia Médico</span>
+        Guia Médico &gt; Vinculações &gt;{" "}
+        <span className="font-semibold text-black">Especialidade Guia Médico</span>
       </div>
 
       {/* Título e Botões */}
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
         <h1 className="text-2xl font-bold text-[#008B8B]">
-          Vinculação da Especialidade do Guia Médico
+          Especialidade Guia Médico
         </h1>
         <div className="flex flex-wrap gap-2 shrink-0">
           <Button
