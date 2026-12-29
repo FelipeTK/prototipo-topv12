@@ -33,7 +33,6 @@ type Formulario = {
   difNivel: boolean;
   niveis: [boolean, boolean, boolean, boolean, boolean];
   pai: string;
-  vinculoAtivo: "S" | "N";
 };
 
 type Linha = Record<string, string>;
@@ -139,7 +138,6 @@ function formularioDe(linha: Linha): Formulario {
     difNivel: niveis.some(Boolean),
     niveis,
     pai: "",
-    vinculoAtivo: "S",
   };
 }
 
@@ -172,7 +170,6 @@ function formularioNovo(codigo: string): Formulario {
     difNivel: false,
     niveis: [false, false, false, false, false],
     pai: "",
-    vinculoAtivo: "S",
   };
 }
 
@@ -524,29 +521,6 @@ export function EspecialidadePrestador() {
                             </option>
                           ))}
                         </select>
-                      </td>
-                    </tr>
-                    <tr>
-                      <td />
-                      <td className="hes-check">
-                        <label>
-                          <input
-                            type="radio"
-                            name="ind_vinculo_ativo"
-                            checked={form.vinculoAtivo === "S"}
-                            onChange={() => alterar({ vinculoAtivo: "S" })}
-                          />
-                          Ativo
-                        </label>
-                        <label style={{ marginLeft: 18 }}>
-                          <input
-                            type="radio"
-                            name="ind_vinculo_ativo"
-                            checked={form.vinculoAtivo === "N"}
-                            onChange={() => alterar({ vinculoAtivo: "N" })}
-                          />
-                          Inativo
-                        </label>
                       </td>
                     </tr>
                   </tbody>
