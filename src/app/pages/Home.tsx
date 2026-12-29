@@ -13,6 +13,7 @@ export function Home() {
             <li>Definição do Raio de Abrangência</li>
             <li>Especialidade / Tipo Estab. x Especialidade / Vinculação</li>
             <li>Cadastro de Observação / Título / Vinculação Obs. x Rede x Endereço</li>
+            <li>Vinculação / Regimes de Atendimento</li>
           </ul>
         </div>
       </div>

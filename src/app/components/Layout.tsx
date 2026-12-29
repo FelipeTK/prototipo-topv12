@@ -116,6 +116,17 @@ const menuItems: MenuItem[] = [
         ],
       },
       {
+        id: "sub-vinculacao",
+        label: "Vinculação",
+        children: [
+          {
+            id: "regimes-atendimento",
+            label: "Regimes de Atendimento",
+            path: "/regimes-atendimento",
+          },
+        ],
+      },
+      {
         id: "sub-observacao",
         label: "Observação",
         children: [
@@ -176,6 +187,7 @@ export function Layout() {
     "guia-medico",
     "sub-ordenacao-raio",
     "sub-especialidade",
+    "sub-vinculacao",
     "sub-observacao",
     "sub-rede-indireta",
   ]);
