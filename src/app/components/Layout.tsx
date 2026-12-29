@@ -84,11 +84,6 @@ const menuItems: MenuItem[] = [
         label: "Especialidade",
         children: [
           {
-            id: "tipo-estabelecimento",
-            label: "Tipo de Estabelecimento",
-            path: "/tipo-estabelecimento",
-          },
-          {
             id: "especialidade-guia-medico",
             label: "Especialidade do Guia Médico",
             path: "/especialidade-guia-medico",
@@ -99,19 +94,19 @@ const menuItems: MenuItem[] = [
             path: "/tipo-atendimento-especialidade",
           },
           {
+            id: "vinculacao-especialidade",
+            label: "Vinculação da Especialidade do Guia Médico",
+            path: "/vinculacao-especialidade",
+          },
+          {
             id: "tipo-prestador-tipo-busca",
             label: "Tipo Prestador x Tipo de Busca",
             path: "/tipo-prestador-tipo-busca",
           },
           {
             id: "vinculo-tipo-estab-grupo-servico",
-            label: "Tipo de Estabelecimento x Grupo de Serviço",
+            label: "Tipo Prestador x Grupo de Serviço",
             path: "/vinculo-tipo-estab-grupo-servico",
-          },
-          {
-            id: "vinculacao-especialidade",
-            label: "Vinculação da Especialidade do Guia Médico",
-            path: "/vinculacao-especialidade",
           },
         ],
       },
@@ -149,7 +144,7 @@ const menuItems: MenuItem[] = [
       },
       {
         id: "geracao-pdf",
-        label: "Geração de PDF",
+        label: "Geração PDF de Rede",
         path: "/geracao-pdf",
       },
     ],

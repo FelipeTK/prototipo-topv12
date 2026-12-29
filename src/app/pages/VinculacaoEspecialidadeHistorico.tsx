@@ -39,8 +39,8 @@ export function VinculacaoEspecialidadeHistorico() {
   return (
     <div className="p-6">
       <div className="mb-4 text-sm text-gray-600">
-        TOP Saúde V12 &gt; Gestão Prestador &gt; Regras do Guia Médico &gt;{" "}
-        <span className="text-gray-700">Vinculação de Especialidade do Guia Médico</span> &gt;{" "}
+        Guia Médico &gt; Especialidade &gt;{" "}
+        <span className="text-gray-700">Vinculação da Especialidade do Guia Médico</span> &gt;{" "}
         <span className="font-semibold text-black">Histórico e auditoria</span>
       </div>
 

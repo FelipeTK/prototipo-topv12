@@ -344,8 +344,8 @@ export function GeracaoPdf() {
   return (
     <GmPage>
       <div style={{ marginBottom: 8, fontSize: 12, color: "#777" }}>
-        TOP Saúde V12 &gt; Gestão Prestador &gt; Guia Médico &gt;{" "}
-        <strong style={{ color: "#333" }}>Geração de PDF</strong>
+        Guia Médico &gt;{" "}
+        <strong style={{ color: "#333" }}>Geração PDF de Rede</strong>
       </div>
 
       <GmToolbar
@@ -357,7 +357,7 @@ export function GeracaoPdf() {
       />
 
       <div style={{ fontWeight: 600, fontSize: 15, color: "#007f87", margin: "8px 0 4px" }}>
-        Geração de PDF
+        Geração PDF de Rede
       </div>
 
       <GmSection title="Busca Beneficiário">

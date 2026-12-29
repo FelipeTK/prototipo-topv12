@@ -186,7 +186,7 @@ export function EspecialidadesSemVinculo() {
     <div className="p-6">
       {/* Breadcrumb */}
       <div className="mb-4 text-sm text-gray-600">
-        TOP Saúde V12 &gt; Gestão Prestador &gt; Regras do Guia Médico &gt; Vinculação de Especialidade do Guia Médico &gt;{" "}
+        Guia Médico &gt; Especialidade &gt; Vinculação da Especialidade do Guia Médico &gt;{" "}
         <span className="font-semibold text-black">Especialidades sem Vínculo</span>
       </div>
 

@@ -650,8 +650,8 @@ export function VinculoTipoEstabGrupoServico() {
   return (
     <GmPage>
       <div style={{ marginBottom: 8, fontSize: 12, color: "#777" }}>
-        TOP Saúde V12 &gt; Gestão Prestador &gt; Guia Médico &gt;{" "}
-        <strong style={{ color: "#333" }}>Tipo de Estabelecimento x Grupo de Serviço</strong>
+        Guia Médico &gt; Especialidade &gt;{" "}
+        <strong style={{ color: "#333" }}>Tipo Prestador x Grupo de Serviço</strong>
       </div>
 
       <GmToolbar

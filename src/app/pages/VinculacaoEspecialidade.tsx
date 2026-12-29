@@ -372,8 +372,8 @@ export function VinculacaoEspecialidade() {
     <div className="p-6">
       {/* Breadcrumb */}
       <div className="mb-4 text-sm text-gray-600">
-        TOP Saúde V12 &gt; Gestão Prestador &gt; Regras do Guia Médico &gt;{" "}
-        <span className="font-semibold text-black">Vinculação de Especialidade do Guia Médico</span>
+        Guia Médico &gt; Especialidade &gt;{" "}
+        <span className="font-semibold text-black">Vinculação da Especialidade do Guia Médico</span>
       </div>
 
       {/* Título e Botões */}

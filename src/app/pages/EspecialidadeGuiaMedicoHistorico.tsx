@@ -38,7 +38,7 @@ export function EspecialidadeGuiaMedicoHistorico() {
   return (
     <div className="p-6">
       <div className="mb-4 text-sm text-gray-600">
-        TOP Saúde V12 &gt; Gestão Prestador &gt; Regras do Guia Médico &gt;{" "}
+        Guia Médico &gt; Especialidade &gt;{" "}
         <span className="text-gray-700">Especialidade do Guia Médico</span> &gt;{" "}
         <span className="font-semibold text-black">Histórico e auditoria</span>
       </div>

@@ -40,7 +40,7 @@ export function TipoEstabelecimentoHistorico() {
     <div className="p-6">
       {/* Breadcrumb */}
       <div className="mb-4 text-sm text-gray-600">
-        TOP Saúde V12 &gt; Gestão Prestador &gt; Guia Médico &gt; Tipo de Estabelecimento &gt;{" "}
+        Guia Médico &gt; Tipo de Estabelecimento &gt;{" "}
         <span className="font-semibold text-black">Histórico de Alterações</span>
       </div>
 
