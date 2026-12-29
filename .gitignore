@@ -57,3 +57,7 @@ logs/
 # beside it.
 /.plugins/
 /.opencode-skills/
+
+# Wrangler
+.wrangler
+.dev.vars*
