@@ -1,6 +1,6 @@
 import { useCallback, useMemo, useState, type CSSProperties } from "react";
 import { toast } from "sonner";
-import { Download, Eraser, History, Save } from "lucide-react";
+import { Eraser, History, Save } from "lucide-react";
 import {
   GmBtn,
   GmHelp,
@@ -183,26 +183,6 @@ export function RegimesAtendimento() {
     toast.success("Regimes de atendimento salvos com sucesso!");
   };
 
-  const extrairCsv = () => {
-    const cabecalho = ["Regime do procedimento", ...COLUNAS.map((coluna) => coluna.label), "Todos"];
-    const corpo = linhas.map((linha) => [
-      linha.regimeProcedimento,
-      ...COLUNAS.map((coluna) => (linha[coluna.key] ? "S" : "N")),
-      linhaTodaMarcada(linha) ? "S" : "N",
-    ]);
-    const csv = [cabecalho, ...corpo]
-      .map((cols) => cols.map((valor) => `"${String(valor).replace(/"/g, '""')}"`).join(";"))
-      .join("\r\n");
-    const blob = new Blob(["\uFEFF" + csv], { type: "text/csv;charset=utf-8;" });
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement("a");
-    link.href = url;
-    link.download = "regimes-atendimento.csv";
-    link.click();
-    URL.revokeObjectURL(url);
-    toast.success("Arquivo CSV gerado.");
-  };
-
   return (
     <GmPage>
       <div style={{ marginBottom: 8, fontSize: 12, color: "#777" }}>
@@ -224,22 +204,16 @@ export function RegimesAtendimento() {
           </>
         }
         right={
-          <>
-            <GmBtn onClick={extrairCsv} title="Baixar CSV dos regimes de atendimento">
-              <Download size={13} />
-              Extrair CSV
-            </GmBtn>
-            <GmBtn
-              onClick={() => {
-                setHistorico(lerHistorico(HIST_KEY));
-                setHistOpen(true);
-              }}
-              title="Histórico"
-            >
-              <History size={13} />
-              Histórico
-            </GmBtn>
-          </>
+          <GmBtn
+            onClick={() => {
+              setHistorico(lerHistorico(HIST_KEY));
+              setHistOpen(true);
+            }}
+            title="Histórico"
+          >
+            <History size={13} />
+            Histórico
+          </GmBtn>
         }
       />
 
